@@ -1,0 +1,12 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: sample-operator-manager-rolebinding
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: sample-operator-manager-role
+subjects:
+- kind: ServiceAccount
+  name: sample-operator-controller-manager
+  namespace: sample-operator-system

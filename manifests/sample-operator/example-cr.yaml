@@ -1,0 +1,21 @@
+apiVersion: sample.example.com/v1alpha1
+kind: SampleResource
+metadata:
+  name: nginx-sample
+  namespace: default
+spec:
+  replicas: 3
+  image: nginx:1.25-alpine
+  port: 80
+  resources:
+    requests:
+      cpu: "100m"
+      memory: "128Mi"
+    limits:
+      cpu: "500m"
+      memory: "512Mi"
+  env:
+    - name: ENVIRONMENT
+      value: "production"
+    - name: LOG_LEVEL
+      value: "info"

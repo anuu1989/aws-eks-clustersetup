@@ -1,0 +1,3 @@
+# This file will be generated when you run: go mod download
+# Run the following command in the sample-operator directory:
+# go mod download && go mod tidy

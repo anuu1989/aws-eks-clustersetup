@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "kubernetes": {
+      "command": "/Users/pinakianurag/.local/bin/uvx",
+      "args": [
+        "mcp-k8s"
+      ],
+      "env": {},
+      "disabled": true,
+      "autoApprove": [
+        "get_pods",
+        "get_services",
+        "get_deployments",
+        "get_nodes"
+      ]
+    },
+    "github": {
+      "command": "/Users/pinakianurag/.local/bin/uvx",
+      "args": [
+        "mcp-server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": ""
+      },
+      "disabled": true,
+      "autoApprove": []
+    }
+  }
+}
